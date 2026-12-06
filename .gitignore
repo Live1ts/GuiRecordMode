@@ -10,6 +10,8 @@ build/
 .project
 .settings/
 
-# Minecraft
+# Minecraft & logs
 run/
+logs/
 *.log
+*.log.gz
